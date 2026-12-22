@@ -2,6 +2,7 @@
 I am a US Army Veteran with 5 years of experience in terminal ballistic missile defense operations/systems, currently enrolled at the University of Maryland working on my BS in cybersecurity and a aspiring security researcher and homelab enthusiast.
 
 Certifications: A+, Sec+, CCNA 
+
 Homelab Stack: UNIFI, Truenas, Proxmox, Tailscale, Jellyfin
 
 
